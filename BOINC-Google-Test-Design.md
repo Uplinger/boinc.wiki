@@ -25,6 +25,6 @@ Also, for this to work properly, it is assumed that at the same level as your ${
 Currently for an example, I did not write the Makefiles to run properly with configure but they are designed to run against someone with these options passed via configure.  ( ./configure --disable-client --disable-manager ).  After running make in your main BOINC directory, change your directory to gtest and run 'make -f Makefile.gtest', then 'make -f Makefile.gtest test'.
 
 # Pull request/visable code
-I have opened a pull request to help visualize the changes listed in this document.  https://github.com/Uplinger/boinc/pull/1   
+I have opened a pull request to help visualize the changes listed in this document.  https://github.com/BOINC/boinc/pull/2443 
 
 You should be able to clone (https://github.com/Uplinger/boinc.git) and then checkout branch 'gtest'.
