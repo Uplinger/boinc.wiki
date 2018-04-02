@@ -15,11 +15,11 @@ Also, for this to work properly, it is assumed that at the same level as your ${
 
 
 #Setup googletest
-    git clone https://github.com/google/googletest.git
-    cd googletest
-    git pull
-    cd googletest/make
-    make
+* git clone https://github.com/google/googletest.git
+* cd googletest
+* git pull
+* cd googletest/make
+* make
 
 # Notes
 Currently for an example, I did not write the Makefiles to run properly with configure but they are designed to run against someone with these options passed via configure.  ( ./configure --disable-client --disable-manager ).  After running make in your main BOINC directory, change your directory to gtest and run 'make -f Makefile.gtest', then 'make -f Makefile.gtest test'.
